@@ -1,5 +1,7 @@
 # CappyTripKit – wycieczka bez papierologii
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyTripKit na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappytripkit/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyTripKit/**
 
 Narzędzie dla nauczyciela. Zbiera w jednym miejscu zgody, wpłaty, koszty i dokumenty wycieczki, a na telefonie pomaga policzyć uczniów.
