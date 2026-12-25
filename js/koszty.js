@@ -1,4 +1,4 @@
-/* KapiTripKit – kosztorys i rozliczenie; wszystkie kwoty w groszach (liczby całkowite). Bez ekranu, działa też w Node. */
+/* CappyTripKit – kosztorys i rozliczenie; wszystkie kwoty w groszach (liczby całkowite). Bez ekranu, działa też w Node. */
 (function (g) {
   'use strict';
   const K = g.KOS = {}; K.gr = s => { const m = /^\s*(\d{1,7})(?:[.,](\d{1,2}))?\s*(?:zł|pln)?\s*$/i.exec(String(s).replace(/(\d)[ \u00a0](?=\d{3})/g, '$1')); return m ? m[1] * 100 + +(m[2] || '0').padEnd(2, '0') : null; }; K.zl = (x, pl = true) => { const a = Math.abs(x), c = String(Math.floor(a / 100)).replace(/\B(?=(\d{3})+$)/g, pl ? '\u00a0' : ','), r = a % 100; return (x < 0 ? '−' : '') + c + (r ? (pl ? ',' : '.') + String(r).padStart(2, '0') : '') + (pl ? '\u00a0zł' : '\u00a0PLN'); };

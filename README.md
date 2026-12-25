@@ -1,6 +1,6 @@
-# KapiTripKit – wycieczka bez papierologii
+# CappyTripKit – wycieczka bez papierologii
 
-**Aplikacja: https://app.cappysoft.pl/KapiTripKit/**
+**Aplikacja: https://app.cappysoft.pl/CappyTripKit/**
 
 Narzędzie dla nauczyciela. Zbiera w jednym miejscu zgody, wpłaty, koszty i dokumenty wycieczki, a na telefonie pomaga policzyć uczniów.
 
