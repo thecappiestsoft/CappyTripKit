@@ -27,7 +27,6 @@ Błędy WCAG w axe przed i po poprawkach: 44 → 0. Liczone łącznie na wszystk
 
 ## Do zrobienia
 
-- [ ] Pierwsze kliknięcie myszą zaraz po zmianie pola liczbowego lub tekstowego bywa pomijane, bo ekran rysuje się od nowa. Tak było już wcześniej; trzeba kliknąć drugi raz.
 - [ ] Test z NVDA i test ręczny klawiaturą.
 
 ## Znane ograniczenia
